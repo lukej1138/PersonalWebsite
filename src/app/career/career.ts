@@ -22,7 +22,6 @@ interface CareerEntry {
   providers: [provideIcons({ simpleCisco })],
 })
 export class Career implements AfterViewInit, OnDestroy {
-  // TODO: swap in real dates/bullets
   readonly entries: CareerEntry[] = [
     {
       id: 'sherm',
@@ -36,26 +35,26 @@ export class Career implements AfterViewInit, OnDestroy {
       logoSrc: '/sherm.svg',
     },
     {
+      id: 'cisco',
+      company: 'Cisco',
+      role: 'Software Engineer Intern',
+      dates: 'Jul 2026 - Dec 2026',
+      bullets: [
+        'During my time working on the Cisco Security Cloud Control, I was able to conduct product-security remediation of enterprise cloud and network-management software, as well as upgrade the team\'s CI/CD observability dashboard to track PR deployment status across ~10 environments.'
+      ],
+      current: false,
+      logoIcon: 'simpleCisco',
+    },
+    {
       id: 'sandbox',
       company: 'Sandbox',
       role: 'Full-Stack Software Engineer',
       dates: 'Sep 2025 – Present',
       bullets: [
-        'When I joined Sandbox, I had no idea how to properly implement or manage scalable applications. Now, I\'m leading our top-project\'s onboarding and mentoring programs.'
+        'When I joined Sandbox, I had no idea how to properly implement or manage scalable applications. Now, I\'m leading our top-project\'s onboarding and mentoring programs as a technical lead.'
       ],
       logoSrc: '/sbox.svg',
-      current: false,
-    },
-    {
-      id: 'cisco',
-      company: 'Cisco',
-      role: 'Software Engineer Intern',
-      dates: 'Jul 2026 - Present',
-      bullets: [
-        'Currently working on the Cisco Security Cloud Control, where I\'m conducting product-security remediation of enterprise cloud and network-management software, specifically as a part of Anthropic\'s Project Glasswing.'
-      ],
       current: true,
-      logoIcon: 'simpleCisco',
     },
   ];
 

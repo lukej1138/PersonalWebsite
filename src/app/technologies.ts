@@ -44,7 +44,7 @@ export class Technologies {
 
     // Missing from filter tags
     { id: 31, name: 'Swing',        imgUrl: '/swing.png' },
-    { id: 32, name: 'Netlify',      imgUrl: 'https://cdn.simpleicons.org/netlify' },
+    { id: 32, name: 'Netlify',      imgUrl: 'https://cdn.simpleicons.org/netlify/white/white' },
   ];
 
   getData(): TechInfo[] {
